@@ -1,0 +1,113 @@
+﻿Analyzing flutter_application_2...                              
+
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\features\auth\auth_pages.dart:5:9 - use_super_parameters
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check. Guard a 'State.context' use with a 'mounted' check on the State, and other BuildContext use with a 'mounted' check on the BuildContext - lib\features\auth\auth_pages.dart:74:57 - use_build_context_synchronously
+   info - Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation - lib\features\auth\auth_pages.dart:92:24 - prefer_const_constructors
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\features\auth\auth_pages.dart:108:9 - use_super_parameters
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check. Guard a 'State.context' use with a 'mounted' check on the State, and other BuildContext use with a 'mounted' check on the BuildContext - lib\features\auth\auth_pages.dart:164:57 - use_build_context_synchronously
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\features\auth\auth_pages.dart:188:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\features\dashboard\favorites_page.dart:7:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\features\dashboard\home_content.dart:8:9 - use_super_parameters
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\features\dashboard\home_content.dart:21:138 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\features\dashboard\home_content.dart:59:124 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\features\dashboard\home_content.dart:81:228 - deprecated_member_use
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\features\dashboard\home_dashboard.dart:9:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\features\dashboard\live_chat_page.dart:7:9 - use_super_parameters
+   info - The private field _messages could be 'final'. Try making the field 'final' - lib\features\dashboard\live_chat_page.dart:15:17 - prefer_final_fields
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\features\emergency\emergency_info.dart:6:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\features\explore\explore.dart:6:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\features\onboarding\onboarding.dart:5:9 - use_super_parameters
+   info - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check - lib\features\onboarding\onboarding.dart:16:33 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\features\onboarding\onboarding.dart:28:85 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\features\onboarding\onboarding.dart:87:69 - deprecated_member_use
+warning - Unused import: 'package:url_launcher/url_launcher.dart'. Try removing the import directive - lib\features\place\place_details.dart:3:8 - unused_import
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\features\place\place_details.dart:11:9 - use_super_parameters
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\features\place\place_details.dart:36:127 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\features\place\place_details.dart:49:158 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\features\place\place_details.dart:51:140 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation - lib\features\place\place_details.dart:56:32 - prefer_const_constructors
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\features\place\place_details.dart:121:9 - use_super_parameters
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre. Try replacing the use of the deprecated member with the replacement - lib\features\place\place_details.dart:151:21 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre. Try replacing the use of the deprecated member with the replacement - lib\features\place\place_details.dart:152:21 - deprecated_member_use
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\features\place\place_details.dart:225:9 - use_super_parameters
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\features\place\place_details.dart:236:134 - deprecated_member_use
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\features\place\place_details.dart:261:9 - use_super_parameters
+warning - Unused import: 'package:deshexplorer/models/app_models.dart'. Try removing the import directive - lib\features\place\place_widgets.dart:3:8 - unused_import
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\features\place\place_widgets.dart:36:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\features\place\place_widgets.dart:77:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\features\profile\booking_history_page.dart:6:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\features\profile\settings_page.dart:4:9 - use_super_parameters
+warning - Unused import: 'package:deshexplorer/features/auth/auth_pages.dart'. Try removing the import directive - lib\features\profile\user_profile.dart:3:8 - unused_import
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\features\profile\user_profile.dart:12:9 - use_super_parameters
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\features\profile\user_profile.dart:24:138 - deprecated_member_use
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\features\travel\travel_pages.dart:6:9 - use_super_parameters
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\features\travel\travel_pages.dart:24:88 - deprecated_member_use
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\features\travel\travel_pages.dart:55:9 - use_super_parameters
+   info - The private field _entries could be 'final'. Try making the field 'final' - lib\features\travel\travel_pages.dart:62:30 - prefer_final_fields
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\features\travel\travel_pages.dart:82:91 - deprecated_member_use
+   info - The 'child' argument should be last in widget constructor invocations. Try moving the argument to the end of the argument list - lib\features\travel\travel_pages.dart:100:9 - sort_child_properties_last
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\main.dart:10:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\main_old.dart:10:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\main_old.dart:444:9 - use_super_parameters
+   info - Don't use 'BuildContext's across async gaps. Try rewriting the code to not use the 'BuildContext', or guard the use with a 'mounted' check - lib\main_old.dart:455:33 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\main_old.dart:467:85 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\main_old.dart:525:69 - deprecated_member_use
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\main_old.dart:575:9 - use_super_parameters
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check. Guard a 'State.context' use with a 'mounted' check on the State, and other BuildContext use with a 'mounted' check on the BuildContext - lib\main_old.dart:640:51 - use_build_context_synchronously
+   info - Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation - lib\main_old.dart:656:24 - prefer_const_constructors
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\main_old.dart:672:9 - use_super_parameters
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check. Guard a 'State.context' use with a 'mounted' check on the State, and other BuildContext use with a 'mounted' check on the BuildContext - lib\main_old.dart:725:51 - use_build_context_synchronously
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\main_old.dart:747:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\main_old.dart:799:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\main_old.dart:838:9 - use_super_parameters
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\main_old.dart:851:138 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\main_old.dart:885:124 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\main_old.dart:906:228 - deprecated_member_use
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\main_old.dart:976:9 - use_super_parameters
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\main_old.dart:988:245 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation - lib\main_old.dart:994:202 - prefer_const_constructors
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\main_old.dart:1007:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\main_old.dart:1032:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\main_old.dart:1066:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\main_old.dart:1114:9 - use_super_parameters
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\main_old.dart:1123:181 - deprecated_member_use
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\main_old.dart:1135:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\main_old.dart:1149:9 - use_super_parameters
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\main_old.dart:1175:127 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\main_old.dart:1187:171 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\main_old.dart:1187:464 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation - lib\main_old.dart:1191:32 - prefer_const_constructors
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\main_old.dart:1245:9 - use_super_parameters
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre. Try replacing the use of the deprecated member with the replacement - lib\main_old.dart:1275:21 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre. Try replacing the use of the deprecated member with the replacement - lib\main_old.dart:1276:21 - deprecated_member_use
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\main_old.dart:1340:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\main_old.dart:1359:9 - use_super_parameters
+   info - The private field _messages could be 'final'. Try making the field 'final' - lib\main_old.dart:1367:17 - prefer_final_fields
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\main_old.dart:1446:9 - use_super_parameters
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\main_old.dart:1455:247 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation - lib\main_old.dart:1463:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation - lib\main_old.dart:1463:146 - prefer_const_constructors
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\main_old.dart:1472:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\main_old.dart:1485:9 - use_super_parameters
+   info - The private field _entries could be 'final'. Try making the field 'final' - lib\main_old.dart:1492:30 - prefer_final_fields
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\main_old.dart:1503:251 - deprecated_member_use
+   info - The 'child' argument should be last in widget constructor invocations. Try moving the argument to the end of the argument list - lib\main_old.dart:1515:9 - sort_child_properties_last
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\main_old.dart:1550:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\main_old.dart:1576:9 - use_super_parameters
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\main_old.dart:1583:234 - deprecated_member_use
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\main_old.dart:1607:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\main_old.dart:1629:9 - use_super_parameters
+   info - Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation - lib\main_old.dart:1648:449 - prefer_const_constructors
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\shared\payment_success_dialog.dart:4:9 - use_super_parameters
+   info - Parameter 'key' could be a super parameter. Trying converting 'key' to a super parameter - lib\shared\place_card.dart:7:9 - use_super_parameters
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss. Try replacing the use of the deprecated member with the replacement - lib\shared\place_card.dart:23:84 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation - lib\shared\place_card.dart:30:202 - prefer_const_constructors
+
+flutter : 102 issues found. (ran in 1.8s)
+At line:1 char:80
++ ... application_2'; flutter analyze --no-pub > analysis2.txt 2>&1; Write- ...
++                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (102 issues found. (ran in 1.8s):S 
+   tring) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
